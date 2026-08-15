@@ -1,6 +1,8 @@
+
+
 # Youtube Keyword Extractor
 
-**YouTube extract video tags without the need for the official YouTube API USING JAVASCRIPT**
+**Extract YouTube video tags without the need for the official YouTube API using JavaScript**
 
 # Installation
 
@@ -43,5 +45,3 @@ national, geographic, animal, earth, water, mountain, adventure, wild, attack, e
 
 
 ## Inspired By [YoutubeTags](https://github.com/nuhmanpk/YoutubeTags/)
-
-
